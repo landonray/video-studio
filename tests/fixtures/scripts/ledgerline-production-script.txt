@@ -1,0 +1,115 @@
+Ledgerline overview video: script
+Runtime: about 5:50. The narration is 825 words, about 5:30 at 150 words a minute, plus beats for the visuals. This is a made-up product, written as a test fixture.
+
+Running order
+1	Cold open
+2	What we'll cover
+3	What Ledgerline is, and who it's for
+4	Stage 1: Gather
+5	Stage 2: Match
+6	Stage 3: Sort
+7	Stage 4: Check
+8	Check: why it matters
+9	Check: we measured it
+10	Check: you stay in charge
+11	Check: what it costs
+12	Check: ready to share
+13	Stage 5: Report
+14	Easy to start
+15	Call to action
+
+Look and motion (for the animators)
+Palette: warm paper and ink, one accent, forest green. Use vermilion only for a flagged mistake.
+Type: Newsreader (serif) for headlines and big numbers; a plain sans for interface text.
+Motion: one idea on screen at a time. Numbers tick; nothing bounces.
+Footnote rules: every figure on screen carries a small source line (see ADR-12 in the design notes).
+
+## Scene 1: Cold open
+
+On screen: A shoebox of paper receipts tips over and fans across a desk.
+
+VO: Somewhere in this shoebox is the receipt that saves you at tax time. And it looks exactly like the four hundred around it.
+
+## Scene 2: What we'll cover
+
+On screen: Five stage names appear in a row, one by one.
+
+VO: In the next few minutes, we're going to show you how Ledgerline takes a messy year of receipts, invoices and bank statements and turns it into clean books, in five simple stages: gather, match, sort, check and report. No accounting degree needed, and no spreadsheets to babysit ever again.
+
+## Scene 3: What Ledgerline is, and who it's for
+
+On screen: A small bakery, a dog groomer and a design studio, each with a laptop.
+
+VO: Ledgerline is bookkeeping for small businesses that would rather be doing the work they love. If you run a shop, a studio or a service with a handful of people, and the books always slide to the bottom of the list, it was built for you.
+
+## Scene 4: Stage 1: Gather
+
+On screen: Rail: 01 Gather. Receipts fly from a phone camera into a tidy stack.
+
+VO: First, gather. Snap a receipt with your phone, forward an invoice email, or connect your bank. Ledgerline reads the date, the amount and the vendor from each one, and files the original so you can find it again in seconds, years from now,  Paper receipts fade over time; the copy in Ledgerline doesn't. And because everything lands in one place, you stop hunting through inboxes, glove boxes and coat pockets every time a number doesn't add up.
+
+## Scene 5: Stage 2: Match
+
+On screen: Rail: 02 Match. Bank lines slide next to their receipts and click together.
+
+VO: Next, match. Every line on your bank statement is paired with the receipt or invoice behind it. Most pairs are found for you. The few it isn't sure about are set aside for a quick look, with its best guess already filled in,  A match takes a tap. A whole month of them usually takes less time than making a cup of coffee, and you can do it from your phone while you wait for one.
+
+## Scene 6: Stage 3: Sort
+
+On screen: Rail: 03 Sort. Coloured category labels drop onto each pair.
+
+VO: Then, sort. Each expense goes into the category your accountant expects, like supplies, travel or rent. Ledgerline learns from your corrections, so the second month needs fewer than the first, and by the third month  If something is genuinely unusual, like a one-off equipment purchase, it asks you once, remembers the answer, and never asks again.
+
+## Scene 7: Stage 4: Check
+
+On screen: Rail: 04 Check. A gentle sweep passes over the ledger and flags two lines.
+
+VO: Fourth, check. Before anything is final, Ledgerline looks for the mistakes people make when they're tired: the same bill paid twice, a personal coffee on the business card, a receipt with a typo in the total. Each one is flagged with a short, plain explanation  You decide what to do about each one: fix it, keep it, or leave a note for later.
+
+## Scene 8: Check: why it matters
+
+On screen: A small stack of coins grows as each flagged mistake is fixed.
+
+VO: Those little mistakes add up. A duplicate payment here, a missed deduction there, and by the end of the year it's real money. Catching them while they're fresh takes a minute. Catching them in April takes an afternoon, and sometimes  That is the whole idea behind checking as you go: small, regular, and over before it becomes a chore.
+
+## Scene 9: Check: we measured it
+
+On screen: Two bars: hours per month before and after.
+
+VO: We measured it with a group of early customers. Before Ledgerline, they spent about six hours a month on their books. After three months, it was under one hour. The time didn't go to shortcuts. It went to the boring parts that  Five hours a month back is more than a working week every year.
+
+## Scene 10: Check: you stay in charge
+
+On screen: A hand taps Approve on a flagged line; it turns green.
+
+VO: You stay in charge the whole way. Nothing is changed without your say, every suggestion shows its reason, and you can undo any step. If you work with an accountant, invite them in, and they see exactly what you see,  No more emailing spreadsheets back and forth, and no more wondering which version is the latest one.
+
+## Scene 11: Check: what it costs
+
+On screen: A single price tag, no monthly meter.
+
+VO: Checking is included. There's no charge per receipt, per bank account or per flag, and no surprise bill when you have a busy month. The price you see is the price you pay, whether you file ten receipts or ten thousand. Cancel any time, and take every receipt and every record with you when you go.
+
+## Scene 12: Check: ready to share
+
+On screen: A neat folder labelled Year End closes.
+
+VO: When the checks are done, your year is ready to share: a tidy folder with every receipt, every match and every category, in a format any accountant can open without asking you  Hand it over, and get on with the rest of your day.
+
+## Scene 13: Stage 5: Report
+
+On screen: Rail: 05 Report. Three simple charts draw themselves.
+
+VO: Finally, report. See where the money went this month, which customers pay late, and how this quarter compares with the last. The reports use plain words instead of jargon, and every number links back to the receipts behind it, so you can always see why a figure is what it is. When you're planning the next year,  No more guessing whether you can afford the new oven, the second van or the extra pair of hands for the busy season.
+
+## Scene 14: Easy to start
+
+On screen: A laptop opens to a short welcome screen.
+
+VO: Getting started takes an afternoon. Connect your bank, forward a few invoices, snap the receipts in your wallet, and let it catch up on the rest. If you'd like a hand, our team will walk you through your first month,  Most people are fully caught up within a week.
+
+## Scene 15: Call to action
+
+On screen: The receipts from the open fold into the Ledgerline logo.
+
+VO: Ledgerline. Keep the books in minutes a week instead of a weekend a month. Try it free for your first quarter. Love it, or leave it. After that, buy it once, and own it forever.

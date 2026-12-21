@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Video Studio production server (one Node process: API + built front end on port 4305).
+  TEMPLATE: not installed. See scripts/README.md for how to install it at go-live.
+  Replace __REPO__ with the absolute path to the main checkout (no trailing slash), and __NODE__
+  with the output of `which node`.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.video-studio</string>
+
+  <key>WorkingDirectory</key>
+  <string>__REPO__</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>__NODE__</string>
+    <string>--env-file=__REPO__/.env</string>
+    <string>__REPO__/dist/server/server/index.js</string>
+  </array>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <!-- Overrides NODE_ENV in .env. With DEV_LOGIN_EMAIL set, the server refuses to start. -->
+    <key>NODE_ENV</key>
+    <string>production</string>
+    <!-- Listen on IPv6 and IPv4 ("::" is dual-stack on macOS). The Cloudflare tunnel dials
+         "localhost" as [::1]; with 0.0.0.0 (IPv4 only) it got connection refused → 502. -->
+    <key>HOST</key>
+    <string>::</string>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <!-- Don't restart-loop faster than every 10 s if it keeps crashing (e.g. bad config). -->
+  <key>ThrottleInterval</key>
+  <integer>10</integer>
+
+  <key>StandardOutPath</key>
+  <string>__HOME__/Library/Logs/video-studio.log</string>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Logs/video-studio.log</string>
+</dict>
+</plist>

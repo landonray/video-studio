@@ -1,0 +1,1 @@
+{"job_id":"test-explainer-001","stage":"done","waiting":null,"activity":"Approved. Final video is version 2","review":{"video":"/Users/example/VideoStudio/jobs/test-explainer-001/renders/video-v2.mp4","duration_seconds":11.57},"version":2,"handled_approvals":["apr-explainer-001","chg-explainer-001","apr-explainer-002"],"error":null,"updated_at":"2026-10-21T21:00:08Z"}

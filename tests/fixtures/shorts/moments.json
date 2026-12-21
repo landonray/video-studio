@@ -1,0 +1,31 @@
+{
+  "fixes": {
+    "Exampel": "Example"
+  },
+  "moments": [
+    {
+      "id": "m1",
+      "title": "Outdated plugins are a security risk",
+      "start": 21.68,
+      "end": 71.72,
+      "hook": "Opens on a hard stat (63% of sites run outdated plugins) and lands on the security risk it creates.",
+      "crop_x": 0.5
+    },
+    {
+      "id": "m2",
+      "title": "WordPress is not free",
+      "start": 169.08,
+      "end": 205.64,
+      "hook": "Opens on license fees, turns on the subscription-forever twist, and lands on the punchline that WordPress is not actually free.",
+      "crop_x": 0.5
+    },
+    {
+      "id": "m3",
+      "title": "Fragile tech stacks",
+      "start": 120.0,
+      "end": 150.0,
+      "hook": "An old tech stack left alone becomes fragile; why proactive upkeep matters.",
+      "crop_x": 0.5
+    }
+  ]
+}
